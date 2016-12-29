@@ -20,6 +20,12 @@
 
 5:学习资料：
 
+http://www.jianshu.com/p/763322683f23
+
+http://www.jianshu.com/p/220955eefc1f
+
+http://www.jianshu.com/p/2c4799fa91a4
+
 http://gank.io/post/560e15be2dca930e00da1083
 
 http://reactivex.io/
